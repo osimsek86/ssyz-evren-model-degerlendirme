@@ -1,6 +1,6 @@
 # EVREN CV Evaluation, Threshold Calibration & ONNX Visual Audit
 
-[![CI](https://github.com/osimsek86/evren-cv-eval-visual-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/osimsek86/evren-cv-eval-visual-audit/actions/workflows/ci.yml)
+[![CI](https://github.com/osimsek86/evren-model-degerlendirme/actions/workflows/ci.yml/badge.svg)](https://github.com/osimsek86/evren-model-degerlendirme/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 Saf **NumPy + OpenCV** tabanlı nesne tespiti (object detection) model değerlendirme, güven eşiği (`conf`) kalibrasyonu ve **GT vs. ONNX Prediction** görsel hata denetim paketi.
