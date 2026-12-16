@@ -46,6 +46,5 @@ print(analyze_map_gap(81.17, 56.80))
 ```
 
 ## İlgili Açık Kaynak Varlıklar
-- **Çoklu-Mimari CV & ONNX Benchmark (GitHub):** [osimsek86/evren-multiarch-cv-onnx-benchmark](https://github.com/osimsek86/evren-multiarch-cv-onnx-benchmark)
 
 > **Not:** Paylaşılan metrikler kendi kontrollü deneylerimizin gözlemidir; kesin kural veya garanti taşımaz. Üretim sistemlerinde kendi veri setiniz ve hedef donanımınız üzerinde doğrulama yapmanız önerilir.
